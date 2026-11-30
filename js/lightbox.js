@@ -1,4 +1,4 @@
-/* Generic lightbox — click any .install-photos figure to pop it out
+/* Generic lightbox: click any .install-photos figure to pop it out
    full-screen. Each .install-photos grid is its own gallery; prev/next
    cycles within the grid you opened. */
 const grids = Array.from(document.querySelectorAll('.install-photos'));

@@ -40,7 +40,7 @@ window.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-/* Photo stacks — click the top photo to send it to the back and
+/* Photo stacks: click the top photo to send it to the back and
    reveal the next one underneath. */
 document.querySelectorAll('.photo-stack').forEach((stack) => {
   const items = Array.from(stack.querySelectorAll('.stack-item'));

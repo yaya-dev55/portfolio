@@ -13,10 +13,10 @@ const id = params.get('id');
 const piece = getPiece(id) || PIECES[0];
 const index = PIECES.findIndex((p) => p.id === piece.id) + 1;
 
-document.getElementById('pageTitle').textContent = `${piece.name} — Yinqi Li`;
+document.getElementById('pageTitle').textContent = `${piece.name} | Yinqi Li`;
 document.getElementById('pageDesc').setAttribute('content', piece.tagline);
 document.getElementById('pieceEyebrow').textContent =
-  `01 — 3D MODELING  /  SPEC.0${index}`;
+  `01 / 3D MODELING  /  SPEC.0${index}`;
 document.getElementById('pieceTitle').textContent = piece.name;
 document.getElementById('pieceTagline').textContent = piece.tagline;
 document.getElementById('pieceMedium').textContent = piece.medium;
